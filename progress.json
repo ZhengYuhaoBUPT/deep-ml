@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T14:23:43.612Z",
+  "generated_at": "2026-11-29T21:07:39.244Z",
   "items": {
     "math:12": {
       "kind": "math",
@@ -222,6 +222,17 @@
       "last_pushed_at": "2026-11-26T14:23:43.023Z",
       "language": "python",
       "lines": 15
+    },
+    "math:164": {
+      "kind": "math",
+      "id": "164",
+      "title": "Perplexity as Exponentiated Cross-Entropy",
+      "difficulty": "easy",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/164",
+      "path": "math/0164-perplexity-as-exponentiated-cross-entropy",
+      "first_solved_at": "2026-11-29T21:07:38.531Z",
+      "last_pushed_at": "2026-11-29T21:07:38.531Z"
     }
   }
 }
