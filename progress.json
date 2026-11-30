@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T11:52:45.970Z",
+  "generated_at": "2026-11-30T11:57:22.210Z",
   "items": {
     "math:12": {
       "kind": "math",
@@ -246,6 +246,19 @@
       "last_pushed_at": "2026-11-30T11:52:45.313Z",
       "language": "python",
       "lines": 30
+    },
+    "problem:988": {
+      "kind": "problem",
+      "id": "988",
+      "title": "Train Bigram Language Model as a Neural Network",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/988",
+      "path": "problems/0988-train-bigram-language-model-as-a-neural-network",
+      "first_solved_at": "2026-11-30T11:57:21.609Z",
+      "last_pushed_at": "2026-11-30T11:57:21.609Z",
+      "language": "python",
+      "lines": 53
     }
   }
 }
