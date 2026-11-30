@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**19** solved · 11 problems · 1 labs · 7 math
+**20** solved · 12 problems · 1 labs · 7 math
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [BPE Decode Token IDs to Text](https://www.deep-ml.com/problems/951) | easy | 2026-11-18 | [solution](problems/0951-bpe-decode-token-ids-to-text) |
+| [Build Bigram Count Matrix from Words](https://www.deep-ml.com/problems/983) | easy | 2026-11-30 | [solution](problems/0983-build-bigram-count-matrix-from-words) |
 | [Calculate 2x2 Matrix Inverse](https://www.deep-ml.com/problems/8) | easy | 2026-11-04 | [solution](problems/0008-calculate-2x2-matrix-inverse) |
 | [Construct Next-Token Prediction Targets](https://www.deep-ml.com/problems/954) | easy | 2026-11-26 | [solution](problems/0954-construct-next-token-prediction-targets) |
 | [Regex-Based Text Tokenizer](https://www.deep-ml.com/problems/940) | easy | 2026-11-18 | [solution](problems/0940-regex-based-text-tokenizer) |

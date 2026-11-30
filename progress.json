@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:07:39.244Z",
+  "generated_at": "2026-11-30T11:52:45.970Z",
   "items": {
     "math:12": {
       "kind": "math",
@@ -233,6 +233,19 @@
       "path": "math/0164-perplexity-as-exponentiated-cross-entropy",
       "first_solved_at": "2026-11-29T21:07:38.531Z",
       "last_pushed_at": "2026-11-29T21:07:38.531Z"
+    },
+    "problem:983": {
+      "kind": "problem",
+      "id": "983",
+      "title": "Build Bigram Count Matrix from Words",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/983",
+      "path": "problems/0983-build-bigram-count-matrix-from-words",
+      "first_solved_at": "2026-11-30T11:52:45.313Z",
+      "last_pushed_at": "2026-11-30T11:52:45.313Z",
+      "language": "python",
+      "lines": 30
     }
   }
 }
