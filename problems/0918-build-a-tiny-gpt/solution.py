@@ -6,23 +6,25 @@ class TinyGPT(nn.Module):
         super().__init__()
         
         # 1. 词嵌入与位置嵌入
-        self.token_emb = nn.Embedding(vocab_size, d_model)
-        self.pos_emb = nn.Embedding(max_seq_len, d_model)
+        self.pos_emb = nn.Embedding(max_seq_len,d_model)
+        self.token_emb = nn.Embedding(vocab_size,d_model)
         
         # 2. Transformer 模块堆叠
         # 题目要求使用 nn.TransformerEncoderLayer 并配置为 Pre-LN (norm_first=True)
         # 虽然叫 EncoderLayer，但在加上因果掩码后，它完全等价于 Decoder 的模块
-        self.blocks = nn.ModuleList([
-            nn.TransformerEncoderLayer(
-                d_model=d_model,
+        self.blocks = nn.ModuleList(
+            [
+                nn.TransformerEncoderLayer(
+                d_model = d_model,
                 nhead=num_heads,
                 dim_feedforward=4 * d_model,
                 activation='gelu',
                 batch_first=True,
                 norm_first=True,
                 dropout=0.0
-            ) for _ in range(num_layers)
-        ])
+                ) for _ in range(num_layers)
+            ]
+        )
         
         # 3. 最后的 LayerNorm 和输出头
         self.ln_f = nn.LayerNorm(d_model)
