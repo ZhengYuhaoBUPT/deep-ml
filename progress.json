@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:26:22.454Z",
+  "generated_at": "2026-12-01T12:34:14.248Z",
   "items": {
     "math:12": {
       "kind": "math",
@@ -415,6 +415,19 @@
       "last_pushed_at": "2026-12-01T12:26:21.847Z",
       "language": "python",
       "lines": 26
+    },
+    "problem:385": {
+      "kind": "problem",
+      "id": "385",
+      "title": "Beam Search Decoding",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/385",
+      "path": "problems/0385-beam-search-decoding",
+      "first_solved_at": "2026-12-01T12:34:13.638Z",
+      "last_pushed_at": "2026-12-01T12:34:13.638Z",
+      "language": "python",
+      "lines": 42
     }
   }
 }
