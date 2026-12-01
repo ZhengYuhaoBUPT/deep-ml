@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:59:13.710Z",
+  "generated_at": "2026-12-01T12:01:57.498Z",
   "items": {
     "math:12": {
       "kind": "math",
@@ -361,6 +361,19 @@
       "path": "intuition/cut-the-long-tail-cut-the-long-tail",
       "first_solved_at": "2026-12-01T11:59:13.077Z",
       "last_pushed_at": "2026-12-01T11:59:13.077Z",
+      "language": "python",
+      "lines": 21
+    },
+    "intuition:greedy-trap": {
+      "kind": "intuition",
+      "id": "greedy-trap",
+      "title": "The greedy trap",
+      "difficulty": "easy",
+      "category": "Attention and language models",
+      "url": "https://www.deep-ml.com/intuition/greedy-trap",
+      "path": "intuition/greedy-trap-the-greedy-trap",
+      "first_solved_at": "2026-12-01T12:01:56.886Z",
+      "last_pushed_at": "2026-12-01T12:01:56.886Z",
       "language": "python",
       "lines": 21
     }

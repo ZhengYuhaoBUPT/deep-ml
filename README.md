@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**29** solved · 17 problems · 2 labs · 7 math · 3 intuition
+**30** solved · 17 problems · 2 labs · 7 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -56,6 +56,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Confident or cautious](https://www.deep-ml.com/intuition/temperature) | easy | 2026-12-01 | [solution](intuition/temperature-confident-or-cautious) |
 | [Cut the long tail](https://www.deep-ml.com/intuition/cut-the-long-tail) | easy | 2026-12-01 | [solution](intuition/cut-the-long-tail-cut-the-long-tail) |
 | [Roll a loaded die](https://www.deep-ml.com/intuition/roll-a-loaded-die) | easy | 2026-12-01 | [solution](intuition/roll-a-loaded-die-roll-a-loaded-die) |
+| [The greedy trap](https://www.deep-ml.com/intuition/greedy-trap) | easy | 2026-12-01 | [solution](intuition/greedy-trap-the-greedy-trap) |
 
 ---
 
