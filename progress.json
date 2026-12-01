@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:54:58.318Z",
+  "generated_at": "2026-12-01T11:59:13.710Z",
   "items": {
     "math:12": {
       "kind": "math",
@@ -350,6 +350,19 @@
       "last_pushed_at": "2026-12-01T11:54:57.738Z",
       "language": "python",
       "lines": 11
+    },
+    "intuition:cut-the-long-tail": {
+      "kind": "intuition",
+      "id": "cut-the-long-tail",
+      "title": "Cut the long tail",
+      "difficulty": "easy",
+      "category": "Probabilities from scores",
+      "url": "https://www.deep-ml.com/intuition/cut-the-long-tail",
+      "path": "intuition/cut-the-long-tail-cut-the-long-tail",
+      "first_solved_at": "2026-12-01T11:59:13.077Z",
+      "last_pushed_at": "2026-12-01T11:59:13.077Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }
