@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**27** solved · 17 problems · 2 labs · 7 math · 1 intuition
+**28** solved · 17 problems · 2 labs · 7 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -54,6 +54,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Confident or cautious](https://www.deep-ml.com/intuition/temperature) | easy | 2026-12-01 | [solution](intuition/temperature-confident-or-cautious) |
+| [Roll a loaded die](https://www.deep-ml.com/intuition/roll-a-loaded-die) | easy | 2026-12-01 | [solution](intuition/roll-a-loaded-die-roll-a-loaded-die) |
 
 ---
 
