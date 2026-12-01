@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**31** solved · 18 problems · 2 labs · 7 math · 4 intuition
+**32** solved · 19 problems · 2 labs · 7 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -27,6 +27,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [LU Decomposition of a Square Matrix](https://www.deep-ml.com/problems/333) | medium | 2026-11-17 | [solution](problems/0333-lu-decomposition-of-a-square-matrix) |
 | [Partitioned Inverse via Schur Complements](https://www.deep-ml.com/problems/1775) | medium | 2026-11-16 | [solution](problems/1775-partitioned-inverse-via-schur-complements) |
 | [Temperature Sampling](https://www.deep-ml.com/problems/378) | medium | 2026-12-01 | [solution](problems/0378-temperature-sampling) |
+| [Top-p (Nucleus) Sampling](https://www.deep-ml.com/problems/383) | medium | 2026-12-01 | [solution](problems/0383-top-p-nucleus-sampling) |
 | [Train Bigram Language Model as a Neural Network](https://www.deep-ml.com/problems/988) | medium | 2026-11-30 | [solution](problems/0988-train-bigram-language-model-as-a-neural-network) |
 | [Woodbury, Sherman-Morrison and the Determinant Lemma](https://www.deep-ml.com/problems/1774) | medium | 2026-11-16 | [solution](problems/1774-woodbury-sherman-morrison-and-the-determinant-lemma) |
 | [Build a Tiny GPT](https://www.deep-ml.com/problems/918) | hard | 2026-11-30 | [solution](problems/0918-build-a-tiny-gpt) |
