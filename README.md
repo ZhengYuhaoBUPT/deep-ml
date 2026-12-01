@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**32** solved · 19 problems · 2 labs · 7 math · 4 intuition
+**33** solved · 20 problems · 2 labs · 7 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -17,6 +17,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Calculate 2x2 Matrix Inverse](https://www.deep-ml.com/problems/8) | easy | 2026-11-04 | [solution](problems/0008-calculate-2x2-matrix-inverse) |
 | [Calculate Perplexity for Language Models](https://www.deep-ml.com/problems/320) | easy | 2026-11-30 | [solution](problems/0320-calculate-perplexity-for-language-models) |
 | [Construct Next-Token Prediction Targets](https://www.deep-ml.com/problems/954) | easy | 2026-11-26 | [solution](problems/0954-construct-next-token-prediction-targets) |
+| [Greedy Autoregressive Text Generation](https://www.deep-ml.com/problems/1070) | easy | 2026-12-01 | [solution](problems/1070-greedy-autoregressive-text-generation) |
 | [Implement Weight Tying Between Embedding and LM Head](https://www.deep-ml.com/problems/1026) | easy | 2026-12-01 | [solution](problems/1026-implement-weight-tying-between-embedding-and-lm-head) |
 | [Regex-Based Text Tokenizer](https://www.deep-ml.com/problems/940) | easy | 2026-11-18 | [solution](problems/0940-regex-based-text-tokenizer) |
 | [Token Embedding Lookup Table](https://www.deep-ml.com/problems/945) | easy | 2026-11-26 | [solution](problems/0945-token-embedding-lookup-table) |

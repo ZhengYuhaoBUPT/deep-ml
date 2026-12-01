@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:19:31.313Z",
+  "generated_at": "2026-12-01T12:26:22.454Z",
   "items": {
     "math:12": {
       "kind": "math",
@@ -400,6 +400,19 @@
       "path": "problems/0383-top-p-nucleus-sampling",
       "first_solved_at": "2026-12-01T12:19:30.677Z",
       "last_pushed_at": "2026-12-01T12:19:30.677Z",
+      "language": "python",
+      "lines": 26
+    },
+    "problem:1070": {
+      "kind": "problem",
+      "id": "1070",
+      "title": "Greedy Autoregressive Text Generation",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/1070",
+      "path": "problems/1070-greedy-autoregressive-text-generation",
+      "first_solved_at": "2026-12-01T12:26:21.847Z",
+      "last_pushed_at": "2026-12-01T12:26:21.847Z",
       "language": "python",
       "lines": 26
     }
