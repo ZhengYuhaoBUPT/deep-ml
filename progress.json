@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:34:14.248Z",
+  "generated_at": "2026-12-07T15:37:08.230Z",
   "items": {
     "math:12": {
       "kind": "math",
@@ -428,6 +428,19 @@
       "last_pushed_at": "2026-12-01T12:34:13.638Z",
       "language": "python",
       "lines": 42
+    },
+    "intuition:distance-not-place": {
+      "kind": "intuition",
+      "id": "distance-not-place",
+      "title": "Distance, not place",
+      "difficulty": "easy",
+      "category": "Attention and language models",
+      "url": "https://www.deep-ml.com/intuition/distance-not-place",
+      "path": "intuition/distance-not-place-distance-not-place",
+      "first_solved_at": "2026-12-07T15:37:07.570Z",
+      "last_pushed_at": "2026-12-07T15:37:07.570Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }
