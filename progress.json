@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:44:30.542Z",
+  "generated_at": "2026-12-07T16:24:36.908Z",
   "items": {
     "math:12": {
       "kind": "math",
@@ -454,6 +454,17 @@
       "last_pushed_at": "2026-12-07T15:44:29.825Z",
       "language": "python",
       "lines": 21
+    },
+    "math:236": {
+      "kind": "math",
+      "id": "236",
+      "title": "Hybrid Attention: KV-Cache and FLOPs Reduction",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/236",
+      "path": "math/0236-hybrid-attention-kv-cache-and-flops-reduction",
+      "first_solved_at": "2026-12-07T16:24:36.200Z",
+      "last_pushed_at": "2026-12-07T16:24:36.200Z"
     }
   }
 }
