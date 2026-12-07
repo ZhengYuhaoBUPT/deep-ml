@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**35** solved · 21 problems · 2 labs · 7 math · 5 intuition
+**36** solved · 21 problems · 2 labs · 7 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -61,6 +61,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Cut the long tail](https://www.deep-ml.com/intuition/cut-the-long-tail) | easy | 2026-12-01 | [solution](intuition/cut-the-long-tail-cut-the-long-tail) |
 | [Distance, not place](https://www.deep-ml.com/intuition/distance-not-place) | easy | 2026-12-07 | [solution](intuition/distance-not-place-distance-not-place) |
 | [Roll a loaded die](https://www.deep-ml.com/intuition/roll-a-loaded-die) | easy | 2026-12-01 | [solution](intuition/roll-a-loaded-die-roll-a-loaded-die) |
+| [Softmax on the go](https://www.deep-ml.com/intuition/softmax-on-the-go) | easy | 2026-12-07 | [solution](intuition/softmax-on-the-go-softmax-on-the-go) |
 | [The greedy trap](https://www.deep-ml.com/intuition/greedy-trap) | easy | 2026-12-01 | [solution](intuition/greedy-trap-the-greedy-trap) |
 
 ---

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:37:08.230Z",
+  "generated_at": "2026-12-07T15:44:30.542Z",
   "items": {
     "math:12": {
       "kind": "math",
@@ -439,6 +439,19 @@
       "path": "intuition/distance-not-place-distance-not-place",
       "first_solved_at": "2026-12-07T15:37:07.570Z",
       "last_pushed_at": "2026-12-07T15:37:07.570Z",
+      "language": "python",
+      "lines": 21
+    },
+    "intuition:softmax-on-the-go": {
+      "kind": "intuition",
+      "id": "softmax-on-the-go",
+      "title": "Softmax on the go",
+      "difficulty": "easy",
+      "category": "Attention and language models",
+      "url": "https://www.deep-ml.com/intuition/softmax-on-the-go",
+      "path": "intuition/softmax-on-the-go-softmax-on-the-go",
+      "first_solved_at": "2026-12-07T15:44:29.825Z",
+      "last_pushed_at": "2026-12-07T15:44:29.825Z",
       "language": "python",
       "lines": 21
     }
