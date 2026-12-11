@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**37** solved · 21 problems · 2 labs · 8 math · 6 intuition
+**38** solved · 22 problems · 2 labs · 8 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -33,6 +33,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Train Bigram Language Model as a Neural Network](https://www.deep-ml.com/problems/988) | medium | 2026-11-30 | [solution](problems/0988-train-bigram-language-model-as-a-neural-network) |
 | [Woodbury, Sherman-Morrison and the Determinant Lemma](https://www.deep-ml.com/problems/1774) | medium | 2026-11-16 | [solution](problems/1774-woodbury-sherman-morrison-and-the-determinant-lemma) |
 | [Build a Tiny GPT](https://www.deep-ml.com/problems/918) | hard | 2026-11-30 | [solution](problems/0918-build-a-tiny-gpt) |
+| [Implement Llama 3.1 RoPE Frequency Rescaling](https://www.deep-ml.com/problems/1024) | hard | 2026-12-11 | [solution](problems/1024-implement-llama-3-1-rope-frequency-rescaling) |
 
 ## Labs
 

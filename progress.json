@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:24:36.908Z",
+  "generated_at": "2026-12-11T20:22:09.513Z",
   "items": {
     "math:12": {
       "kind": "math",
@@ -465,6 +465,19 @@
       "path": "math/0236-hybrid-attention-kv-cache-and-flops-reduction",
       "first_solved_at": "2026-12-07T16:24:36.200Z",
       "last_pushed_at": "2026-12-07T16:24:36.200Z"
+    },
+    "problem:1024": {
+      "kind": "problem",
+      "id": "1024",
+      "title": "Implement Llama 3.1 RoPE Frequency Rescaling",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1024",
+      "path": "problems/1024-implement-llama-3-1-rope-frequency-rescaling",
+      "first_solved_at": "2026-12-11T20:22:08.648Z",
+      "last_pushed_at": "2026-12-11T20:22:08.648Z",
+      "language": "python",
+      "lines": 36
     }
   }
 }
